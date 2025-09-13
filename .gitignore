@@ -1,0 +1,59 @@
+# Ignore Python virtual environments
+venv/
+.env/
+.env
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore PyCharm settings
+.idea/
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore Python bytecode files
+__pycache__/
+*.py[cod]
+
+# Ignore distribution and build directories
+dist/
+build/
+*.egg-info/
+
+# Ignore environment variable files
+.env
+.env.local
+.env.*.local
+
+# Ignore log files
+*.log
+
+# Ignore SQLite database files
+*.sqlite3
+
+# Ignore coverage reports
+htmlcov/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+
+# Ignore mypy and pytype static type checker files
+.mypy_cache/
+.pytype/
+
+# Ignore pipenv files
+Pipfile.lock
+
+# Ignore poetry files
+poetry.lock
+
+# Ignore other files and directories
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+Desktop.ini
